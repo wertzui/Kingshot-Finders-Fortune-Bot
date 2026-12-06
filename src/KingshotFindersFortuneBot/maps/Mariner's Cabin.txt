@@ -1,0 +1,52 @@
+# Map 'Mariner's Cabin' created from kingshotmastery.com. Lines starting with # are comments.
+# Name;x;y as fractions of the board picture
+Painting;0.1646;0.8077
+Oar;0.6213;0.172
+Fishing Net;0.8707;0.1703
+Hammock;0.446;0.4068
+Snake;0.1535;0.0774
+Lobster;0.3401;0.6337
+Bear;0.0792;0.4758
+Floor Drain;0.5722;0.5325
+Coat;0.2946;0.4164
+Globe;0.3595;0.5086
+Shotgun;0.758;0.4687
+Mop;0.7834;0.4687
+Claw Mark;0.7613;0.7323
+Cane;0.2249;0.4687
+Headwear;0.8102;0.6765
+Treasure Map;0.2018;0.521
+Dagger;0.1219;0.3829
+Shield;0.2331;0.1496
+Bread;0.3706;0.7587
+Telescope;0.6541;0.2591
+Starfish;0.0916;0.3031
+Water Stain;0.5103;0.7513
+Fish Bone;0.4694;0.6559
+Ammunition;0.4658;0.4874
+Parrot;0.6123;0.3989
+Mug;0.4621;0.709
+Hanging Banner;0.5199;0.327
+Lifebuoy;0.723;0.2706
+Fake Limb;0.6447;0.6745
+Socks;0.7556;0.5944
+Jam;0.1977;0.6136
+Patch;0.905;0.5796
+Scallop;0.1997;0.3375
+Octopus;0.9658;0.4404
+Grapes;0.2662;0.6121
+Cheese;0.2126;0.6549
+Compass;0.2141;0.4968
+Chest;0.8422;0.3825
+Seaweed;0.9633;0.5057
+Seahorse;0.3606;0.3414
+Seashell;0.9491;0.5487
+Plant;0.1685;0.4834
+Book;0.9223;0.3838
+Ship in a Bottle;0.905;0.3386
+Quill;0.8397;0.5447
+Coral;0.9087;0.5117
+Goggles;0.7324;0.5415
+Sea Turtle;0.9011;0.4772
+Hourglass;0.8285;0.4284
+Envelope;0.8369;0.3459

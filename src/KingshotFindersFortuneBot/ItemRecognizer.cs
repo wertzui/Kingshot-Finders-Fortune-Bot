@@ -45,7 +45,7 @@ public sealed class ItemRecognizer
         for (var i = 0; i < cells.Length; i++)
             cells[i] = [];
 
-        foreach (var word in result.Lines.SelectMany(l => l.Words))
+        foreach (var word in KeepItemWords(result.Lines.SelectMany(l => l.Words).ToList(), rows))
         {
             var rect = word.BoundingRect;
             var centerX = rect.X + rect.Width / 2;
@@ -58,6 +58,22 @@ public sealed class ItemRecognizer
         return cells.Select(JoinInReadingOrder).ToArray();
     }
 
+    /// <summary>
+    /// With a single row of items, only the lowest line(s) of text are item names. Text clearly above it (for example the timer
+    /// of the singleplayer mode) is dropped. This does not depend on the OCR region being aligned exactly.
+    /// A name that wraps into two lines is only about one text height above the lowest line, the timer is more than three.
+    /// </summary>
+    private static List<OcrWord> KeepItemWords(List<OcrWord> words, int rows)
+    {
+        if (rows != 1 || words.Count == 0)
+            return words;
+
+        static double CenterY(OcrWord word) => word.BoundingRect.Y + word.BoundingRect.Height / 2;
+
+        var lowest = words.Max(CenterY);
+        var textHeight = words.Select(w => w.BoundingRect.Height).Order().ElementAt(words.Count / 2);
+        return words.Where(w => lowest - CenterY(w) <= 2 * textHeight).ToList();
+    }
     private static string JoinInReadingOrder(List<(double X, double Y, double Height, string Text)> words)
     {
         var lines = new List<List<(double X, double Y, double Height, string Text)>>();

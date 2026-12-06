@@ -1,0 +1,52 @@
+# Map 'Wagon Camp' created from kingshotmastery.com. Lines starting with # are comments.
+# Name;x;y as fractions of the board picture
+Kite;0.3439;0.0416
+Hammock;0.7982;0.3645
+Scarecrow;0.0914;0.4279
+Hiking Poles;0.9272;0.662
+Fishing Rod;0.9919;0.6767
+Backpack;0.8677;0.8193
+Bread;0.5296;0.7
+Pickaxe;0.2968;0.5522
+Guitar;0.2274;0.713
+Sword;0.0481;0.6611
+Beehive;0.8087;0.1196
+Meat;0.6926;0.699
+Map;0.0966;0.8191
+Drum;0.5445;0.4623
+Axe;0.1103;0.6265
+Kettle;0.564;0.8388
+Chest;0.6273;0.5682
+Shovel;0.4034;0.8701
+Triangle;0.4541;0.5697
+T-shirt;0.7046;0.194
+Potatoes;0.1065;0.7634
+Beast Trap;0.5322;0.9471
+Grilled Skewer;0.3056;0.8139
+Lamp;0.1905;0.3045
+Mushroom;0.8792;0.9101
+Grilled Fish;0.3713;0.7244
+Telescope;0.0653;0.8514
+Mug;0.6687;0.786
+Eggs;0.201;0.0597
+Jam;0.7793;0.7784
+Socks;0.6099;0.1275
+Shield;0.0546;0.5687
+Frying Pan;0.4872;0.4519
+Glove;0.9242;0.8682
+Bowl with Spoon;0.3017;0.86
+Butterfly;0.755;0.8998
+Apple;0.3522;0.6733
+Boots;0.7099;0.5177
+Grapes;0.6145;0.7462
+Squirrel;0.0556;0.1174
+Patch;0.3867;0.3156
+Compass;0.1479;0.89
+Teddy Bear;0.8185;0.6215
+Cheese;0.5332;0.7654
+Bird;0.8253;0.506
+Garlic;0.3613;0.4552
+Book;0.2175;0.4758
+Pocket Knife;0.7514;0.7279
+Horseshoe;0.2036;0.6261
+Crown;0.5505;0.2652

@@ -1,0 +1,52 @@
+# Map 'Scales Pier' created from kingshotmastery.com. Lines starting with # are comments.
+# Name;x;y as fractions of the board picture
+Hot Air Balloon;0.2106;0.0819
+Fishing Rod;0.4868;0.9706
+Shark;0.0963;0.8043
+Oar;0.1921;0.9661
+Sea Turtle;0.3498;0.7135
+Octopus;0.8383;0.8013
+Chest;0.9502;0.7756
+Kite;0.8324;0.3534
+Snake;0.5671;0.2299
+Barrel;0.9568;0.7004
+Book;0.3035;0.9387
+Pufferfish;0.7212;0.8997
+Anchor;0.1298;0.6934
+Crab;0.4808;0.8821
+Fishing Net;0.5036;0.1396
+Lantern;0.2704;0.8464
+Owl;0.7275;0.3654
+Otter;0.323;0.4917
+Stool;0.1947;0.6514
+Pumpkin;0.3956;0.6131
+Starfish;0.0444;0.9845
+Rope;0.6044;0.1193
+Birds;0.2029;0.3464
+Dagger;0.4129;0.9705
+Gecko;0.8112;0.655
+E;0.066;0.4778
+Headwear;0.496;0.551
+Duck;0.6395;0.6111
+Mushroom;0.713;0.7064
+Broom;0.9389;0.5819
+Dragonfly;0.9003;0.9264
+Trophy;0.7915;0.5881
+Dolphin;0.5675;0.5362
+Leaf;0.7531;0.9689
+Bell;0.8882;0.5103
+Badge;0.6255;0.3859
+Sign Post;0.0426;0.5612
+Scallop;0.409;0.8463
+Pineapple;0.2863;0.5422
+Glass Bottle;0.7458;0.7509
+Hourglass;0.4734;0.6286
+Letter;0.2786;0.9048
+Quill;0.3919;0.9516
+Mouse;0.467;0.7129
+Seashell;0.5609;0.6302
+Frog;0.327;0.6142
+Key;0.4901;0.8413
+Pearls;0.6343;0.7418
+Cheese;0.5871;0.7256
+Footprints;0.516;0.7609

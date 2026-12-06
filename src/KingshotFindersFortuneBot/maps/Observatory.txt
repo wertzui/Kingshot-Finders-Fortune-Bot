@@ -1,0 +1,52 @@
+# Map 'Observatory' created from kingshotmastery.com. Lines starting with # are comments.
+# Name;x;y as fractions of the board picture
+Rug;0.1259;0.8938
+Spider Web;0.9411;0.0184
+Door Curtain;0.2667;0.3729
+Broom;0.1161;0.664
+Arrow Sign;0.79;0.8516
+Wreath;0.2312;0.1763
+Shoulder Bag;0.1841;0.3603
+Umbrella;0.4195;0.667
+Plant;0.315;0.5056
+Clock;0.1527;0.0667
+Cello;0.4357;0.4395
+Scepter;0.6172;0.676
+Spider;0.8188;0.1488
+Ladder;0.0698;0.229
+Shield;0.5406;0.4787
+Stool;0.7073;0.709
+Hanging Banner;0.3317;0.1492
+Sword;0.8137;0.5136
+Envelope;0.3729;0.9594
+Globe;0.4937;0.5621
+Horn;0.5095;0.6347
+Painting;0.0523;0.1373
+Book;0.8793;0.709
+Fan;0.4939;0.314
+Shattered Glass;0.91;0.8903
+Bell;0.9525;0.2572
+Gloves;0.2444;0.2656
+Vase;0.9406;0.642
+Wing;0.4416;0.1698
+Gold Coins;0.3629;0.585
+Blueprint;0.897;0.4594
+Trophy;0.1513;0.4509
+Lion Statue;0.4603;0.243
+Rope;0.7222;0.6302
+Chest;0.1371;0.5417
+Wheat;0.12;0.7799
+Medal;0.4311;0.7594
+Gift Box;0.8833;0.5662
+Ruler;0.3189;0.6965
+Crown;0.8595;0.646
+Magnifier;0.3079;0.636
+Bear;0.9358;0.957
+Spool;0.764;0.5104
+Chess Piece;0.932;0.3506
+Brush;0.2234;0.693
+Key;0.2416;0.6161
+8;0.048;0.6146
+Shell;0.3885;0.5142
+Music Note;0.9661;0.4778
+Crescent Moon;0.3671;0.0253

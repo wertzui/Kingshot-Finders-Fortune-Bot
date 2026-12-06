@@ -1,0 +1,54 @@
+# Map 'Schoolroom' created from kingshotmastery.com. Lines starting with # are comments.
+# Name;x;y as fractions of the board picture
+Hanging Net;0.8797;0.287
+Blackboard;0.2142;0.4079
+Chest;0.223;0.9164
+Toolbox;0.1846;0.7202
+Barrel;0.9848;0.7165
+Wooden Horse;0.9052;0.5692
+Coat Rack;0.0482;0.4753
+Backpack;0.5392;0.7739
+Globe;0.519;0.5551
+Telescope;0.7113;0.921
+Trophy;0.5539;0.4377
+Scarf;0.2968;0.4973
+Shield;0.6241;0.5714
+First Aid Kit;0.328;0.712
+Book;0.2568;0.8223
+Violin;0.6532;0.457
+Banner;0.4215;0.3775
+Cat;0.26;0.0415
+Hammer;0.894;0.8496
+Headwear;0.942;0.4903
+Cushion;0.1465;0.5916
+Broom;0.7982;0.5681
+Helmet;0.3281;0.5937
+Picture Frame;0.4496;0.4547
+Cogwheel;0.9104;0.8039
+Blueprint;0.7693;0.7547
+Clock;0.3086;0.2969
+Bell;0.5896;0.3336
+Plant;0.9558;0.4237
+Cheese;0.1123;0.7939
+Teddy Bear;0.3546;0.5431
+Rag;0.6739;0.7834
+Hourglass;0.3466;0.7728
+Drawing Compass;0.0766;0.733
+Apple;0.1943;0.7799
+Mug;0.4149;0.7995
+Claw Mark;0.4392;0.225
+Gloves;0.856;0.0763
+Stamp;0.0499;0.9322
+Goggles;0.7948;0.6912
+Key;0.3762;0.8996
+Wrench;0.7858;0.7832
+Water Stain;0.7474;0.6016
+Owl;0.7049;0.4384
+Quill;0.1887;0.6605
+Scroll;0.4054;0.6266
+Ruler;0.1848;0.626
+Compass;0.8955;0.707
+Lightning;0.4626;0.5981
+Magnifier;0.9553;0.6513
+Pocket Knife;0.9265;0.6644
+Ink Bottle;0.2698;0.5597

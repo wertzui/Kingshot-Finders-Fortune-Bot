@@ -1,0 +1,52 @@
+# Map 'Workshop' created from kingshotmastery.com. Lines starting with # are comments.
+# Name;x;y as fractions of the board picture
+Water Bucket;0.5365;0.8981
+Spider Web;0.9085;0.0339
+Game Board;0.3239;0.6665
+Sword;0.8284;0.7391
+Diary;0.5658;0.645
+Blueprint;0.9805;0.6508
+Helmet;0.0507;0.8469
+Mop;0.2929;0.3861
+Drum;0.3941;0.4489
+Magnifier;0.3107;0.9216
+Triangle;0.1902;0.7783
+Lion Statue;0.5885;0.227
+Coat;0.4236;0.325
+Plant;0.9599;0.5528
+Scarf;0.6649;0.7589
+Rag;0.2958;0.0468
+Arrow;0.6124;0.3165
+Hammer;0.7899;0.6605
+Plane;0.709;0.5562
+Cane;0.0504;0.3692
+Sandwich;0.0463;0.6126
+Clock;0.9647;0.1446
+Slingshot;0.9305;0.2884
+Chest;0.5413;0.3884
+Banner;0.3693;0.2052
+Shield;0.176;0.3864
+Briefcase;0.0508;0.4862
+Catapult;0.2912;0.5013
+Wall Light;0.7823;0.1973
+Feather;0.4536;0.7823
+Water Stain;0.2105;0.6032
+Wrench;0.1251;0.6689
+Water Cup;0.1356;0.5662
+Crack;0.0252;0.2232
+Paper Ball;0.7613;0.9182
+L;0.7776;0.3925
+Wallet;0.4929;0.5367
+Compass;0.0353;0.697
+Carrot;0.7782;0.4755
+Horn;0.5197;0.4597
+Hourglass;0.6036;0.5017
+Trophy;0.9768;0.3864
+Crown;0.1627;0.1292
+Bird;0.8134;0.2996
+Fish Bone;0.579;0.0897
+Calendar;0.9814;0.3286
+Key;0.7008;0.5007
+Horse;0.9765;0.4557
+Footprints;0.1482;0.4464
+Star;0.2568;0.4493

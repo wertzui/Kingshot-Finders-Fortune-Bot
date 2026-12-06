@@ -1,0 +1,53 @@
+# Map 'Airship Deck' created from kingshotmastery.com. Lines starting with # are comments.
+# Name;x;y as fractions of the board picture
+Banner;0.2484;0.816
+Bird;0.0994;0.9453
+Anchor;0.367;0.9367
+Birdcage;0.1014;0.7206
+Deck Hatch;0.4585;0.5971
+Teddy Bear;0.8988;0.7145
+Basket;0.4929;0.7445
+Ladder;0.2626;0.4353
+Plant;0.1193;0.4592
+Globe;0.8897;0.5337
+Telescope;0.0783;0.5838
+Lute;0.596;0.4804
+Pizza Slice;0.2474;0.6608
+Squirrel;0.7095;0.63
+Backpack;0.2893;0.5296
+Moon;0.443;0.1372
+Apple;0.6191;0.1686
+Raccoon;0.5095;0.9345
+Map;0.78;0.5487
+Picture Frame;0.9163;0.6257
+Scarf;0.1701;0.3873
+Cake;0.3474;0.7099
+Glass Bottle;0.1853;0.2896
+Statue;0.6986;0.4992
+Barrel;0.6152;0.55
+Gecko;0.7047;0.333
+Key;0.0987;0.2122
+Ink Bottle;0.8439;0.4424
+Paper Plane;0.9208;0.324
+Water Stain;0.6043;0.7078
+Balloons;0.5452;0.3286
+Snail;0.3135;0.1784
+Bell;0.6321;0.2831
+Starfish;0.8096;0.9622
+Magnifier;0.715;0.5705
+Patch;0.0718;0.0365
+Fork;0.4192;0.7721
+Butterfly;0.8275;0.8068
+Boots;0.2702;0.3359
+Strawberries;0.2389;0.6995
+Grapes;0.261;0.5951
+Z;0.3981;0.4619
+Compass;0.8538;0.5972
+Ring;0.0538;0.1599
+Bee;0.8422;0.1871
+Hourglass;0.0841;0.3527
+Cheese;0.448;0.6648
+Mask;0.1457;0.336
+Acorn;0.7761;0.7628
+Rose;0.4808;0.5227
+Rubber Duck;0.0457;0.4973
