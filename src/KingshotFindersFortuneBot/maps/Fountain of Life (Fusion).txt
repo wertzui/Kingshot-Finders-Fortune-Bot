@@ -1,0 +1,56 @@
+# Map 'Fountain of Life' created from kingshotmastery.com. Lines starting with # are comments.
+# Name;x;y as fractions of the board picture
+Tulips;0.1001;0.9372
+Patio Umbrella;0.9216;0.4219
+Blanket;0.6353;0.8288
+Bug Net;0.0843;0.5363
+Vines;0.156;0.4064
+Kite;0.1115;0.1452
+Flag Garland;0.1216;0.3495
+Sunflower;0.9266;0.8242
+Shovel;0.7549;0.9356
+Scroll;0.5095;0.9621
+Clock Tower;0.6385;0.2627
+Hot Air Balloon;0.7084;0.0252
+Easel;0.367;0.648
+Ladder;0.4177;0.4474
+Scarf;0.081;0.7604
+Teddy;0.2755;0.5086
+Binoculars;0.3049;0.9267
+Headwear;0.0385;0.6462
+Ball;0.7219;0.7169
+Cat;0.7237;0.6246
+Book;0.2387;0.697
+Watering Can;0.8906;0.5666
+Birdcage;0.2885;0.4019
+Guitar;0.719;0.5362
+Squirrel;0.0562;0.0325
+Lifebuoy;0.4334;0.5611
+Banana;0.9003;0.7309
+Harp;0.5993;0.4807
+Magnifier;0.2945;0.8646
+Horseshoe;0.201;0.8373
+Compass;0.4883;0.8852
+Crescent Moon;0.3141;0.3266
+Water Bucket;0.5412;0.6504
+Deer;0.8348;0.4783
+Heart;0.4364;0.7891
+Scissors;0.8744;0.6575
+Leather Boot;0.2157;0.5761
+Music Note;0.5111;0.3864
+Boat;0.5299;0.3116
+Starfish;0.4431;0.3534
+Paper Plane;0.8228;0.1698
+Tent;0.888;0.2625
+Palette;0.4562;0.7344
+Pigeon;0.8879;0.0953
+Hourglass;0.5471;0.5706
+Butterfly;0.1617;0.4458
+Apple;0.2338;0.0519
+Frog;0.4709;0.0463
+Ladybird;0.9007;0.9427
+Crown;0.7881;0.2556
+Potion;0.3637;0.5218
+Rubber Duck;0.551;0.2656
+Bubbles;0.4031;0.2926
+1;0.6189;0.5346

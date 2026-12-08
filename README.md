@@ -24,11 +24,10 @@ The release is self-contained, so no .NET installation is needed.
 
 ## Usage
 
-1. **Game mode.** Choose *Finders Fusion* or *Finders Fortune*. The modes have a different layout, so the right one is needed for reading the item names and for clicking at the right place. The same maps work for both modes.
-2. **Select map file.** Pick the map that is shown in the game. The maps in the `maps` folder are shown as a grid with their pictures. *Open another map file...* opens any other `.txt` map file.
-3. **Select game area.** Drag a rectangle over the whole game screen, from the top left corner to the bottom right corner. `Esc`, or a click without dragging, cancels. The bot scales all positions to this rectangle, so it works with any screen size and aspect ratio.
-4. Optionally change the **Settings** (see below).
-5. Open the game screen and press **Ctrl+Alt+K** to start. Press it again to pause.
+1. **Select map file.** Pick the map that is shown in the game. The map decides the game mode (*Finders Fusion* or *Finders Fortune*), which is read from the file name: `Name (Fusion).txt` or `Name (Fortune).txt`. If a map file has neither suffix, the app asks for the game mode. The maps in the `maps` folder are shown as a grid with their pictures. *Open another map file...* opens any other `.txt` map file.
+2. **Select game area.** Drag a rectangle over the whole game screen, from the top left corner to the bottom right corner. `Esc`, or a click without dragging, cancels. The bot scales all positions to this rectangle, so it works with any screen size and aspect ratio.
+3. Optionally change the **Settings** (see below).
+4. Open the game screen and press **Ctrl+Alt+K** to start. Press it again to pause.
 
 While it runs:
 
@@ -54,7 +53,7 @@ The `maps` folder contains maps for the existing boards. For a new or changed bo
 1. Click *Open website and copy script*. The browser opens the page and a script is copied to the clipboard.
 2. Open the map you want in the browser. Click the address bar, type `javascript:` yourself, paste the script after it and press Enter. Browsers remove `javascript:` from pasted text, so it has to be typed.
 3. The script shows a spinner while it analyzes the item images. It then copies the HTML of the board to the clipboard. If the browser blocks the copy, a box with a *Copy and close* button appears. When it is done, a message is shown.
-4. Click *Next: read HTML and save map* in the app. A Save As dialog opens with the name of the map. Save the map into the `maps` folder. The map image is saved next to it with the same name, and the map is loaded right away.
+4. Click *Next: read HTML and save map* in the app. A Save As dialog opens with the name of the map. Choose the game mode of the map next to the button first. The mode is added to the file name (`Name (Fusion).txt` or `Name (Fortune).txt`). Save the map into the `maps` folder. The map image is saved next to it with the same name, and the map is loaded right away.
 
 The click position of every item is a point inside the real shape of the item, not the middle of its bounding box. So irregular items such as letters or footprints are hit reliably.
 

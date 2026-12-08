@@ -4,12 +4,13 @@ namespace KingshotFindersFortuneBot;
 
 /// <summary>
 /// A game mode. The modes differ in the layout of the item buttons (which area is read with OCR)
-/// and in where the board picture sits on the screen. The maps work for all modes.
+/// and in where the board picture sits on the screen. Every map belongs to one mode, which is part of its file name: "Name (Fusion).txt".
 /// </summary>
 public sealed class GameMode
 {
     /// <summary>The multiplayer mode. Six items in two rows. Measured on a 1138 x 2035 screenshot.</summary>
     public static readonly GameMode Fusion = new(
+        "Fusion",
         "Finders Fusion (multiplayer, 6 items)",
         columns: 3,
         rows: 2,
@@ -22,6 +23,7 @@ public sealed class GameMode
     /// so the OCR area is limited to the row of buttons. Measured on a 576 x 1032 screenshot.
     /// </summary>
     public static readonly GameMode Fortune = new(
+        "Fortune",
         "Finders Fortune (singleplayer, 3 items)",
         columns: 3,
         rows: 1,
@@ -38,8 +40,9 @@ public sealed class GameMode
     private readonly double _ocrBottom;
     private readonly Margins _picture;
 
-    private GameMode(string name, int columns, int rows, double ocrTop, double ocrBottom, Margins picture)
+    private GameMode(string key, string name, int columns, int rows, double ocrTop, double ocrBottom, Margins picture)
     {
+        Key = key;
         Name = name;
         Columns = columns;
         Rows = rows;
@@ -48,10 +51,31 @@ public sealed class GameMode
         _picture = picture;
     }
 
+    /// <summary>The short name that is used in map file names.</summary>
+    public string Key { get; }
     public string Name { get; }
     public int Columns { get; }
     public int Rows { get; }
     public int CellCount => Columns * Rows;
+
+    private string FileNameSuffix => $" ({Key})";
+
+    /// <summary>The mode from the file name of a map ("Name (Fusion).txt"), or null if the name has no mode.</summary>
+    public static GameMode? FromMapPath(string mapPath)
+    {
+        var name = Path.GetFileNameWithoutExtension(mapPath);
+        return All.FirstOrDefault(m => name.EndsWith(m.FileNameSuffix, StringComparison.OrdinalIgnoreCase));
+    }
+
+    /// <summary>The map name without the mode suffix.</summary>
+    public static string GetMapDisplayName(string mapPath)
+    {
+        var name = Path.GetFileNameWithoutExtension(mapPath);
+        return FromMapPath(mapPath) is { } mode ? name[..^mode.FileNameSuffix.Length] : name;
+    }
+
+    /// <summary>The file name (without extension) under which a map of this mode is stored.</summary>
+    public string GetMapFileName(string mapName) => mapName + FileNameSuffix;
 
     /// <summary>The part of the game area with the item names. It must not contain anything else with text.</summary>
     public Rectangle GetOcrRegion(Rectangle gameArea)

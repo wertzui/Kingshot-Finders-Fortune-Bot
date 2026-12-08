@@ -23,6 +23,7 @@ internal sealed class CreateMapDialog : Form
     }
     private readonly Button _openButton = new() { Text = "1. Open website and copy script", AutoSize = true, Padding = new Padding(8, 4, 8, 4) };
     private readonly Button _nextButton = new() { Text = "4. Next: read HTML and save map", AutoSize = true, Padding = new Padding(8, 4, 8, 4) };
+    private readonly ComboBox _modeBox = new() { DropDownStyle = ComboBoxStyle.DropDownList, Width = 260, Margin = new Padding(3, 8, 12, 3) };
 
     public CreateMapDialog()
     {
@@ -58,6 +59,8 @@ internal sealed class CreateMapDialog : Form
             Margin = new Padding(8),
         };
         buttons.Controls.Add(_openButton);
+        buttons.Controls.Add(new Label { Text = "Game mode of the map:", AutoSize = true, Margin = new Padding(12, 14, 3, 3) });
+        buttons.Controls.Add(_modeBox);
         buttons.Controls.Add(_nextButton);
 
         var root = new TableLayoutPanel
@@ -72,6 +75,8 @@ internal sealed class CreateMapDialog : Form
         root.Controls.Add(buttons, 0, 1);
         Controls.Add(root);
 
+        foreach (var mode in GameMode.All)
+            _modeBox.Items.Add(mode);
         _openButton.Click += (_, _) => OpenWebsite();
         _nextButton.Click += (_, _) => CreateMap();
     }
@@ -79,6 +84,9 @@ internal sealed class CreateMapDialog : Form
     private int ScaleLogical(int pixels) => (int)Math.Round(pixels * DeviceDpi / 96.0);
     /// <summary>The path of the saved map file, or null if nothing was saved.</summary>
     public string? SavedPath { get; private set; }
+
+    /// <summary>The game mode that was chosen for the saved map.</summary>
+    public GameMode? SelectedMode { get; private set; }
 
     private void OpenWebsite()
     {
@@ -95,6 +103,12 @@ internal sealed class CreateMapDialog : Form
 
     private async void CreateMap()
     {
+        if (_modeBox.SelectedItem is not GameMode mode)
+        {
+            MessageBox.Show(this, "Select the game mode of the map first. It is stored in the file name.", Text, MessageBoxButtons.OK, MessageBoxIcon.Warning);
+            return;
+        }
+
         MapHtmlParser.ParsedMap map;
         try
         {
@@ -116,7 +130,7 @@ internal sealed class CreateMapDialog : Form
         {
             Title = "Save the map file",
             Filter = "Map files (*.txt)|*.txt|All files (*.*)|*.*",
-            FileName = fileName + ".txt",
+            FileName = mode.GetMapFileName(fileName) + ".txt",
             DefaultExt = "txt",
             OverwritePrompt = true,
         };
@@ -125,6 +139,7 @@ internal sealed class CreateMapDialog : Form
 
         File.WriteAllText(dialog.FileName, map.FileContent, new UTF8Encoding(false));
         SavedPath = dialog.FileName;
+        SelectedMode = mode;
 
         if (map.ImageUrl is not null)
         {

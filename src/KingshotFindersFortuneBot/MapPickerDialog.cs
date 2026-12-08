@@ -87,7 +87,7 @@ internal sealed class MapPickerDialog : Form
             var tile = new Button
             {
                 Size = TileSize,
-                Text = Path.GetFileNameWithoutExtension(path),
+                Text = GameMode.GetMapDisplayName(path),
                 TextImageRelation = TextImageRelation.ImageAboveText,
                 ImageAlign = ContentAlignment.TopCenter,
                 TextAlign = ContentAlignment.BottomCenter,

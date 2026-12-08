@@ -18,7 +18,7 @@ internal sealed class MainForm : Form
     private readonly PictureBox _mapPicture = new() { SizeMode = PictureBoxSizeMode.Zoom, Visible = false, Margin = new Padding(6, 0, 0, 0) };
     private readonly Label _areaLabel = CreateDescription("No game area selected. Drag a rectangle over the whole game. Esc or a click without dragging cancels.");
     private readonly Label _hotkeyLabel = CreateDescription("");
-    private readonly ComboBox _modeBox = new() { DropDownStyle = ComboBoxStyle.DropDownList, Dock = DockStyle.Fill, Margin = new Padding(3, 8, 3, 8) };
+    private readonly Label _modeLabel = CreateDescription("The game mode is set by the selected map.");
     private readonly NumericUpDown _delayBox = new() { Minimum = 0, Maximum = 10000, Increment = 50, Value = 100, Width = 70, Anchor = AnchorStyles.Left };
     private readonly NumericUpDown _cooldownBox = new() { Minimum = 0, Maximum = 10000, Increment = 50, Value = 1000, Width = 70, Anchor = AnchorStyles.Left };
     private readonly NumericUpDown _maxFailuresBox = new() { Minimum = 1, Maximum = 1000, Value = 10, Width = 70, Anchor = AnchorStyles.Left };
@@ -51,10 +51,6 @@ internal sealed class MainForm : Form
         root.Controls.Add(CreateLogBox(), 0, 2);
         Controls.Add(root);
 
-        foreach (var mode in GameMode.All)
-            _modeBox.Items.Add(mode);
-        _modeBox.SelectedItem = _mode;
-        _modeBox.SelectedIndexChanged += (_, _) => SetMode((GameMode)_modeBox.SelectedItem!);
         BuildItemGrid();
 
         _mapButton.Click += (_, _) => SelectMap();
@@ -116,7 +112,7 @@ internal sealed class MainForm : Form
         };
 
         panel.Controls.Add(new Label { Text = "Game mode", Dock = DockStyle.Fill, TextAlign = ContentAlignment.MiddleCenter }, 0, 0);
-        panel.Controls.Add(_modeBox, 1, 0);
+        panel.Controls.Add(_modeLabel, 1, 0);
         panel.Controls.Add(_mapButton, 0, 1);
         panel.Controls.Add(CreateMapInfo(), 1, 1);
         panel.Controls.Add(_areaButton, 0, 2);
@@ -133,6 +129,7 @@ internal sealed class MainForm : Form
     private void SetMode(GameMode mode)
     {
         _mode = mode;
+        _modeLabel.Text = mode.Name;
         BuildItemGrid();
         Log($"Game mode: {mode.Name}.");
     }
@@ -228,14 +225,16 @@ internal sealed class MainForm : Form
     {
         using var dialog = new CreateMapDialog();
         if (dialog.ShowDialog(this) == DialogResult.OK && dialog.SavedPath is { } path)
-            LoadMap(path);
+            LoadMap(path, dialog.SelectedMode);
     }
 
-    private void LoadMap(string path)
+    // The mode comes from the file name of the map. If it has none, the user is asked.
+    private void LoadMap(string path, GameMode? knownMode = null)
     {
+        GameMap map;
         try
         {
-            _map = GameMap.Load(path);
+            map = GameMap.Load(path);
         }
         catch (Exception ex) when (ex is IOException or FormatException)
         {
@@ -243,7 +242,19 @@ internal sealed class MainForm : Form
             return;
         }
 
-        _mapLabel.Text = $"{Path.GetFileName(path)} ({_map.Count} items)";
+        var mode = knownMode ?? GameMode.FromMapPath(path);
+        if (mode is null)
+        {
+            using var modeDialog = new GameModeDialog(Path.GetFileName(path));
+            if (modeDialog.ShowDialog(this) != DialogResult.OK)
+                return;
+
+            mode = modeDialog.SelectedMode;
+        }
+
+        _map = map;
+        SetMode(mode);
+        _mapLabel.Text = $"{GameMode.GetMapDisplayName(path)} ({_map.Count} items)";
         ShowMapPicture(path);
         Log($"Loaded map '{path}' with {_map.Count} items.");
         UpdateHotkeyLabel(false);
@@ -332,7 +343,6 @@ internal sealed class MainForm : Form
         _mapButton.Enabled = !running;
         _createMapButton.Enabled = !running;
         _areaButton.Enabled = !running;
-        _modeBox.Enabled = !running;
         _delayBox.Enabled = !running;
         _cooldownBox.Enabled = !running;
         _neverStopBox.Enabled = !running;
